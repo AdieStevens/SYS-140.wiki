@@ -13,8 +13,8 @@
 # Clocking 
 * Clocks on a sine access, data nowadays is sent twice into the each sine wave 
 # Graphics Processing Unit (GPU)  
-*GPUs are what are used to increase graphic or system performance to the highest level your motherboard can handle  
-*A computer system can have multiple GPUs, if you were mining for crypto this is what you would do.  
+* GPUs are what are used to increase graphic or system performance to the highest level your motherboard can handle  
+* A computer system can have multiple GPUs, if you were mining for crypto this is what you would do.  
 # Processor Cooling  
 * Without a cooler nowadays our systems would overheat super fast. In order to keep them running we have to have some type of cooling, which can take place in different types of ways.  
 * Personally for my pc I have a fan attached to my processor to keep from overheating. 
