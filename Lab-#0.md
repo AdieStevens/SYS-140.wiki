@@ -1,2 +1,2 @@
-# Summary of lab 
+# Summary of lab #0
 In this lab we remotely connected to the skiff work station from our own devices. All the commands in this lab I already knew however, just one that is useful is the ipconfig in CMD, it tells you your ip address. This was a relatively simple lab so I did not run into that much trouble except taking a screen shot on a different device because it wouldn't save to my personal folder. I asked my teacher and he introduced me to the snipping tool which is very useful. 
