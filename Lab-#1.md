@@ -1,1 +1,2 @@
-# test
+# Summary of Lab #1 
+The point of this lab was to understand basic  ASCII, EBCIDEC, decimal, binary, and hexadecimal conversion. This lab was very useful is it was basic code conversion, a tool that is very useful was ascii table converter. Any problem that I had was easily fixed as I watched a couple YouTube videos or even looked up the question online. For example, I was having trouble converting an IP address into hexadecimal notation so I went to Rapid Tables where they have a code converter. 
