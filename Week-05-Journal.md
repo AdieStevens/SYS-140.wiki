@@ -1,0 +1,33 @@
+Chapter 12 from A++ Textbook 
+
+Design Overview  
+It's important for technicians to understand how to build a computer because they need to know all the features of each hardware and what works best with what and what does not work well with what 
+Designing something is like troubleshooting, it all revolves around knowing what you are looking at or for 
+In figure 12.1 it shows the steps usually taken by technicians, at the very top is “creating” this is at the top because you want to know everything else about the device before you put one together to make sure you do it correctly 
+
+Computer System Design  
+There are all sorts of different computer systems one would need in order to do what they want (CAD/CAM, Gaming, Video editing, Virtualization, Thin client, thick client, home theater, home server, industrial computers, and mobile computers). I will go over a couple different workstations that I like and personally use, however, if you are looking to build a computer, before you do anything, make sure you know exactly what you want to use that computer for so you know what parts to buy. 
+Gaming PCs
+The more common type of computer system you will see someone build is for their gaming setup. People design/build their own computers because it will be a lot cheaper and you will get the most out of the money you put into it. For gaming, you do need more high end hardware, this is so the games will perform at their best or even just to perform. You want to make sure you get a good GPU, try and get as much RAM as possible, a high end processor, and very importantly you want a good cooling system or else your gaming pc will overheat. Also this is not including, keyboard, mouse, headphones, and mic. It is important that you get the same quality hardware, because, if you get a really good GPU and not so good processor, your computer will not even be able to perform at the highest level that GPU is capable of. 
+Audio/Video Editing 
+This PC is kinda similar to gaming PCs, you still want pretty high end performing hardware that works well with each other, however, you really want as much space as possible, so you would want a very large capacity hardware. It's important to know that a good graphics card for a gaming PC might not be exactly what you want for your video editing software, sure, it will still perform well, however, if you buy one specialized for video editing you will get the most of your money.  
+Mobile Computer 
+A lot of people have mobile computers which are just a laptop or like a tablet. Most people do not build their own mobile computers however, it is still possible to if you want. What I think is the most important for a mobile computer to look for is storage capacity or a good amount of RAM  
+Home Servers 
+Home servers are used for all different types of uses. For example, my friend has a home server that we use to play minecraft on. All it has is one processor and 16 gigs of RAM, a hard drive and a motherboard. Sure it isn't the best Home server possible, however, it gets the job done and it runs pretty smoothly. This is going to be a lot less expensive than your typical computer system because you don’t need a GPU or other excessive features. 
+
+Motherboard and Associated Component Design  
+The motherboard specifically correlates with the cpu and chipset, so make sure you know that they are compatible together before buying one or the other. You could also maybe base your motherboard off the cpu that you would like to get. You can choose a processor from either AMD and Intel who both give you good value for whatever processor you're looking for, meaning you'll get the most out of your money. When comparing your processor you might need to measure them in nanometers, referred to in the chapter, usually lower number means less heat produced because it is less powerful. You will also need to look for what memory you want before buying a motherboard/chipset because they only support certain types of memory. Memory part was a bit confusing in this part of the chapter so I will need to work on this more in class. 
+
+Storage Subsystem Design   
+The subsystem storage is made of magnetic/flash technologies, when constructing your subsystem storage it is very important to know how long you will be using this data, or how long until it will be replaced/upgraded. Table 12.2 shows what your storage device options can be. 
+
+Troubleshooting Overview  (Optional, more of a skim through)  
+Must have a good attitude and drive to fix which can be hard sometimes especially if you are easily frustrated. It is also a good safety option to always have your data backed up just in case things do go wrong. There are many troubleshooting strategies you can do, ask a fellow associate, look at problems similar to this in the past, go to your textbooks/notes, or even look it up online, the quicker the better. It can be a lot easier if you use reasoning and logical steps provided in this chapter. 
+
+
+Based on the chapter, what are the three most important components to think about if you were building a computer for yourself? How about if you were building a computer for another family member?  
+First I obviously would say that the first thing that is important is to know what I am doing for the most part, there is a first thing with everything, however, it is important to be prepared. Second  I'd say it is to know what workstation my family member or I would want, whether it be a video editing base PC or a Gaming PC. Then lastly I think it is important to do research on every hardware you think you are getting either for yourself or for a family member, making sure it is compatible with all your other hardware, that way everything works when you put it together. Also just a bonus I think while doing this research on these different hardwares for my computer, I would try to get the most bang for my buck. 
+Think back to the last time you had to troubleshoot a problem with your computer. What steps did you follow? Did you follow a different set of steps than the book recommends, and if so, do you think following the book's steps would have worked out better or worse? 
+	I have had a PC for a long time and have had to do a lot of troubleshooting. Most of my troubleshooting consists of either asking my friends or just looking it up online. I'd say I did follow these steps in the chapter for the most part, it was kind of just how I always approached it. However, what I did not do which could make my life a lot easier was after the problem was solved, either make note of it and how it was solved, or ask my friend how they solved it and make note of it. 
+
